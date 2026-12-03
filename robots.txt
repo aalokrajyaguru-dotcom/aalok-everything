@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aalokrajyaguru-dotcom.github.io/aalok-everything/sitemap.xml
