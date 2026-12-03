@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "people": [
+    {
+      "id": "charlie-munger",
+      "number": "01",
+      "name": "Charlie Munger",
+      "fields": [
+        "Investing",
+        "Decision-making"
+      ],
+      "description": "Investor, Berkshire Hathaway vice-chairman and multidisciplinary thinker."
+    },
+    {
+      "id": "warren-buffett",
+      "number": "02",
+      "name": "Warren Buffett",
+      "fields": [
+        "Investing",
+        "Business"
+      ],
+      "description": "Investor and chairman of Berkshire Hathaway."
+    },
+    {
+      "id": "michael-mauboussin",
+      "number": "03",
+      "name": "Michael Mauboussin",
+      "fields": [
+        "Investing",
+        "Decision-making",
+        "Research"
+      ],
+      "description": "Researcher and author focused on markets, expectations and decision quality."
+    },
+    {
+      "id": "aswath-damodaran",
+      "number": "04",
+      "name": "Aswath Damodaran",
+      "fields": [
+        "Investing",
+        "Economics",
+        "Research"
+      ],
+      "description": "Professor and valuation researcher."
+    },
+    {
+      "id": "samir-arora",
+      "number": "05",
+      "name": "Samir Arora",
+      "fields": [
+        "Investing"
+      ],
+      "description": "Investor and technology entrepreneur."
+    },
+    {
+      "id": "rajeev-thakkar",
+      "number": "06",
+      "name": "Rajeev Thakkar",
+      "fields": [
+        "Investing"
+      ],
+      "description": "Indian investment professional and fund manager."
+    },
+    {
+      "id": "sunil-singhania",
+      "number": "07",
+      "name": "Sunil Singhania",
+      "fields": [
+        "Investing"
+      ],
+      "description": "Indian investor and investment professional."
+    },
+    {
+      "id": "daniel-kahneman",
+      "number": "08",
+      "name": "Daniel Kahneman",
+      "fields": [
+        "Psychology",
+        "Decision-making",
+        "Research"
+      ],
+      "description": "Psychologist and Nobel laureate whose work shaped behavioural economics."
+    },
+    {
+      "id": "robert-shiller",
+      "number": "09",
+      "name": "Robert Shiller",
+      "fields": [
+        "Economics",
+        "Research"
+      ],
+      "description": "Economist and Nobel laureate known for work on markets and narratives."
+    },
+    {
+      "id": "sanjay-bakshi",
+      "number": "10",
+      "name": "Sanjay Bakshi",
+      "fields": [
+        "Investing",
+        "Decision-making"
+      ],
+      "description": "Investor, educator and writer on value investing and behavioural finance."
+    },
+    {
+      "id": "nassim-nicholas-taleb",
+      "number": "11",
+      "name": "Nassim Nicholas Taleb",
+      "fields": [
+        "Economics",
+        "Decision-making",
+        "Writing & media"
+      ],
+      "description": "Essayist and researcher known for work on uncertainty, risk and robustness."
+    },
+    {
+      "id": "robert-cialdini",
+      "number": "12",
+      "name": "Robert Cialdini",
+      "fields": [
+        "Psychology",
+        "Decision-making"
+      ],
+      "description": "Social psychologist known for research on influence and persuasion."
+    },
+    {
+      "id": "tim-urban",
+      "number": "13",
+      "name": "Tim Urban",
+      "fields": [
+        "Writing & media",
+        "Decision-making"
+      ],
+      "description": "Writer and illustrator known for long-form explainers."
+    },
+    {
+      "id": "devina-mehra",
+      "number": "14",
+      "name": "Devina Mehra",
+      "fields": [
+        "Investing",
+        "Research"
+      ],
+      "description": "Indian investment professional and writer."
+    },
+    {
+      "id": "nick-sleep",
+      "number": "15",
+      "name": "Nick Sleep",
+      "fields": [
+        "Investing"
+      ],
+      "description": "Investor known for the Nomad Investment Partnership letters."
+    },
+    {
+      "id": "benjamin-graham",
+      "number": "16",
+      "name": "Benjamin Graham",
+      "fields": [
+        "Investing",
+        "Writing & media"
+      ],
+      "description": "Investor, professor and foundational author on value investing."
+    },
+    {
+      "id": "seth-klarman",
+      "number": "17",
+      "name": "Seth Klarman",
+      "fields": [
+        "Investing"
+      ],
+      "description": "Investor and author of Margin of Safety."
+    },
+    {
+      "id": "ramesh-damani",
+      "number": "18",
+      "name": "Ramesh Damani",
+      "fields": [
+        "Investing",
+        "Writing & media"
+      ],
+      "description": "Indian investor and market commentator."
+    },
+    {
+      "id": "shane-parrish",
+      "number": "19",
+      "name": "Shane Parrish",
+      "fields": [
+        "Decision-making",
+        "Writing & media"
+      ],
+      "description": "Writer and interviewer focused on mental models and decision-making."
+    },
+    {
+      "id": "nate-silver",
+      "number": "20",
+      "name": "Nate Silver",
+      "fields": [
+        "Research",
+        "Decision-making",
+        "Writing & media"
+      ],
+      "description": "Statistician and writer known for probabilistic forecasting."
+    }
+  ]
+}
