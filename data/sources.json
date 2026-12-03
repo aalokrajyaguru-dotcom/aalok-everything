@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "notes": "Add only feeds and source endpoints checked by a human. RSS discovery creates candidates, not verified archive entries.",
+  "sources": []
+}
