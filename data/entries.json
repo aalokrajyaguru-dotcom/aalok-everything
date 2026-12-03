@@ -1,5 +1,44 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "entries": []
+  "updated_at": "2026-12-03",
+  "entries": [
+    {
+      "id": "warren-buffett-2023-berkshire-letter",
+      "title": "2023 Letter to Berkshire Hathaway Shareholders",
+      "people": [
+        "warren-buffett"
+      ],
+      "creator": "Warren E. Buffett",
+      "date": "2024-02-24",
+      "date_type": "publication",
+      "format": "Shareholder letter",
+      "url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "access": "free",
+      "description": "Buffett's annual letter reviewing Berkshire's 2023 performance and reflecting on Charlie Munger's role and legacy.",
+      "sources": [
+        "https://www.berkshirehathaway.com/news/feb2024.pdf",
+        "https://www.berkshirehathaway.com/letters/letters.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "warren-buffett-2024-berkshire-letter",
+      "title": "2024 Letter to Berkshire Hathaway Shareholders",
+      "people": [
+        "warren-buffett"
+      ],
+      "creator": "Warren E. Buffett",
+      "date": "2025-02-22",
+      "date_type": "publication",
+      "format": "Shareholder letter",
+      "url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "access": "free",
+      "description": "Buffett's annual letter accompanying Berkshire Hathaway's 2024 annual report.",
+      "sources": [
+        "https://www.berkshirehathaway.com/news/feb1825.pdf",
+        "https://www.berkshirehathaway.com/letters/letters.html"
+      ],
+      "verified": true
+    }
+  ]
 }
