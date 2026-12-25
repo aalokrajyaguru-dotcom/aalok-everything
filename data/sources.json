@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "notes": "Publisher-owned RSS/Atom feeds checked during initial setup. Discovery produces leads only; every archive entry still requires human verification.",
+  "notes": "Publisher-owned feeds checked against the publishers' public sites or feed directories. Discovery produces leads only; every archive entry still requires human verification.",
   "sources": [
     {
       "id": "aswath-damodaran-blog",
@@ -25,22 +25,6 @@
       "people": ["nassim-nicholas-taleb"],
       "publisher_url": "https://nntaleb.substack.com/",
       "format": "Newsletter"
-    },
-    {
-      "id": "farnam-street",
-      "name": "Farnam Street — Shane Parrish",
-      "feed_url": "https://www.farnamstreetblog.com/feed/",
-      "people": ["shane-parrish"],
-      "publisher_url": "https://fs.blog/",
-      "format": "Blog and interviews"
-    },
-    {
-      "id": "wait-but-why",
-      "name": "Wait But Why — Tim Urban",
-      "feed_url": "https://waitbutwhy.com/feed",
-      "people": ["tim-urban"],
-      "publisher_url": "https://waitbutwhy.com/",
-      "format": "Blog"
     }
   ]
 }
