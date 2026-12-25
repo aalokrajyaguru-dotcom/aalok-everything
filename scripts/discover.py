@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 SOURCES=ROOT/"data/sources.json"
 QUEUE=ROOT/"data/review-queue.json"
+ENTRIES=ROOT/"data/entries.json"
 def read(path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 def text(node, names):
@@ -32,8 +33,11 @@ def parse_feed(xml, source):
         if title and link: out.append((title,link,date))
     return out
 def main():
-    cfg=read(SOURCES,{"sources":[]}); queue=read(QUEUE,{"schema_version":1,"candidates":[]})
-    known={c.get("id") for c in queue["candidates"]}; added=0; failures=[]
+    cfg=read(SOURCES,{"sources":[]}); queue=read(QUEUE,{"schema_version":1,"candidates":[]}); entries=read(ENTRIES,{"entries":[]})
+    known={c.get("id") for c in queue["candidates"]}
+    # Do not rediscover records that have already been verified and published.
+    known.update(hashlib.sha256(e.get("url","").strip().encode()).hexdigest() for e in entries.get("entries",[]) if e.get("url"))
+    added=0; failures=[]
     for source in cfg.get("sources",[]):
         url=source.get("feed_url")
         if not url: continue
