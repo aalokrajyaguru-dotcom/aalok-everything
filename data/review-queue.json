@@ -1,5 +1,331 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T19:18:48.175615+00:00",
-  "candidates": []
+  "updated_at": "2026-12-25T19:06:57.762068+00:00",
+  "candidates": [
+    {
+      "id": "457770219661c2747c2ccc3f1ca35d2870801f015c4e92717a16c0f3de38e10c",
+      "title": "Teaching in the AI Age: My Spring 2027 Classes!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html",
+      "published_raw": "Fri, 04 Dec 2026 17:22:25 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555705+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "6a0cd19749342e1a600ce9a3ee5a0f8de6153604c459e1faefa6360242f2db2e",
+      "title": "The Cost of Human Frailty: Nvidia's Jensen Huang Test!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html",
+      "published_raw": "Thu, 19 Nov 2026 21:21:08 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555728+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "52d3aa25d00e6a8d5aa6f2ab2668dd1c94218c28f0930080f92bcebd7b7e8523",
+      "title": "The Rocky Road from Aggregate to Per Share Value: Anthropic's IPO update",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-rocky-road-from-aggregate-to-per.html",
+      "published_raw": "Thu, 19 Nov 2026 00:24:25 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555734+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "01cd9bf26ab5458aae02e03f983b1bc6813369602f47a15c3133ba597843dd84",
+      "title": "The AI Trade Deconstructed: AI Builders, AI Suppliers and AI Product firms!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-ai-trade-deconstructed-ai-builders.html",
+      "published_raw": "Mon, 09 Nov 2026 13:37:55 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555738+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "02e7875ff464fdf588687fdd699892ba4747bedb5739e2f4766e8585ad9db6fc",
+      "title": "The Anthropic Feedback Loop: The Cost of Capital Delusion and Diversion!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-anthropic-feedback-loop-cost-of.html",
+      "published_raw": "Tue, 03 Nov 2026 20:11:36 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555741+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "131974b6f917dd40e300752653674384911f2ea783c549f705c64d565fa0f7bf",
+      "title": "The Anthropic Prospectus Arrives: My (but not the) IPO valuation!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/10/the-anthropic-prospectus-arrives-ipo.html",
+      "published_raw": "Wed, 28 Oct 2026 18:07:02 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555744+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "5c56e87087c486849c79a73cf709efee977e0385327a97e9a55261ab946f5f4f",
+      "title": "From Eyeballs to Annual Run Rates (ARR): Buzzy Pricing Metrics and the Anthropic Trade!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/10/from-eyeballs-to-annual-run-rates-arr.html",
+      "published_raw": "Thu, 22 Oct 2026 22:02:13 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555747+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "fc4c8e919afe92ba431adecaea5a3283ee366d063522d6c33d096ffee0dc0313",
+      "title": "Stock Prices, Earnings and Cashflows: The AI Effect plays through!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/10/stock-prices-earnings-and-cashflows-ai.html",
+      "published_raw": "Thu, 08 Oct 2026 21:35:32 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555750+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "96c97b02de59fae22fe9539b4824ddc15c1baf8a6fcc025a19a5f1d5898a5f49",
+      "title": "Interest Rates and Stock Prices: An Old Debate Flares up!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/09/interest-rates-and-stock-prices-old.html",
+      "published_raw": "Thu, 10 Sep 2026 16:37:37 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555753+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "6a24ea28eec9d3956f858fd002a89a935a1cf48e9535bb27e0caf6e53939df9f",
+      "title": "The Scaling and Profitability Trade off: Venture Capital's Weakest Link!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/09/the-scaling-and-profitability-trade-off.html",
+      "published_raw": "Wed, 02 Sep 2026 17:39:51 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555755+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "302e0cdca1b5aa99944df345fcc436c418b6eb3847556628c75421a439ac03cd",
+      "title": "AI's Bar Mitzvah Moment: From Hype & Hope to Business Questions!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/08/ais-bar-mitzvah-moment-from-hype-hope.html",
+      "published_raw": "Thu, 20 Aug 2026 21:18:56 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555759+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "7b9882af224a997887b18ca1df0f9d9bb19a04f2abbd1d1892a540f3fbc245f3",
+      "title": "The Situational Awareness Blow-up: The Collateral Damage from Investing Conviction!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/08/the-situational-awareness-blow-up.html",
+      "published_raw": "Tue, 11 Aug 2026 02:15:39 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555761+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "c0e0ad8458fccf1762e3e801ac58e026c6fb4b7261c1938f2c521a408b266439",
+      "title": "Information Timing and Release: The Gaming of Guidance!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/07/information-timing-and-release-gaming.html",
+      "published_raw": "Wed, 29 Jul 2026 22:06:44 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555764+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "68162cf987d17eb1c96a7bc7510ccf6d91c4a9d7877b7040e4093704740acae8",
+      "title": "Country Risk: Drivers, Measures and Investment Implications - The 2026 Edition!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/07/country-risk-drivers-measures-and.html",
+      "published_raw": "Wed, 15 Jul 2026 21:40:14 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555767+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "4aba632a507d46e3af45cd993c99cb7a2bd42f4fca44f03b99bd0da0a2eb4ac2",
+      "title": "SpaceX, OpenAI and Anthropic: The S&P 500 Inclusion Question and Investment Consequences!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/06/indexology-index-mechanics-and.html",
+      "published_raw": "Thu, 18 Jun 2026 22:07:23 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555770+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "77d0fd59edd0cfb6399e2d4718e56cb49686432809140d4dab945c83fc5e2a13",
+      "title": "Revisiting the SpaceX Valuation: A Post-Prospectus Update!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/06/a-weeks-ago-i-assessed-value-of-spacex.html",
+      "published_raw": "Thu, 04 Jun 2026 22:43:35 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555773+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "6820dca33d9c6e621a2a98d4120e7049a36e2d4cee90fa7745d0e3e4ea896010",
+      "title": "An Ode to Restraint: Lessons from the Tim Cook Legacy",
+      "url": "https://aswathdamodaran.blogspot.com/2026/05/an-ode-to-restraint-lessons-from-tim.html",
+      "published_raw": "Wed, 06 May 2026 21:47:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555775+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "52012d6c4b38d4e14571de90543dcfc7000e723b55faf2630c9465f4a81afefa",
+      "title": "To a Trillion(s) Dollars and beyond: A SpaceX IPO Odyssey!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/04/to-trillion-dollars-and-beyond-spacex.html",
+      "published_raw": "Thu, 23 Apr 2026 21:20:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555781+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "f0ec681cb811b109df142d3afb056a245268bd88aba75d9aad7ed07cd28baf1c",
+      "title": "Oil, War and the Global Economy: The Market's Narrative in March 2026",
+      "url": "https://aswathdamodaran.blogspot.com/2026/04/oil-war-and-global-economy-markets.html",
+      "published_raw": "Wed, 01 Apr 2026 21:33:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555784+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "f9d6c01d36b0de64c3248c7f84b1c87ebc8dcfb6a3edadcdfdb3b26364e4472f",
+      "title": "Finding your investing lodestar: In Search of an Investment Philosophy",
+      "url": "https://aswathdamodaran.blogspot.com/2026/03/finding-your-investing-lodestar-in.html",
+      "published_raw": "Tue, 24 Mar 2026 17:23:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555787+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "6252913de056e9d66d5af940791d43c47ad895d92277f41a3ee492af4bb70467",
+      "title": "The Price of Risk: An Equity Risk Premium Monologue!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/03/the-price-of-risk-equity-risk-premium.html",
+      "published_raw": "Sun, 15 Mar 2026 23:05:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555789+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "4683eb6e949161510462f1c93fa1c69f377f06326270354717df99f1b58cd93f",
+      "title": "AI Scenarios: From Doomsday Destruction to Do-Nothing Bots!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/03/ai-scenarios-from-economic-doomsday-to.html",
+      "published_raw": "Wed, 04 Mar 2026 22:10:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555792+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "0c72bfc6c091dc2bc63a593d5d0d449b2830b444e8a990c333d6a2f9ad8f20e9",
+      "title": "Data Update 8 for 2026: Time for Harvesting - Dividends and Buybacks",
+      "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-8-for-2026-time-for.html",
+      "published_raw": "Tue, 24 Feb 2026 23:45:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555795+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "83eacf19dd830e703f3f4d2193d7a6c12a493a03fccdbaa21c56e2cc7a941f6b",
+      "title": "Data Update 7 for 2026: Debt and Taxes",
+      "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-7-for-2026-debt-and-taxes.html",
+      "published_raw": "Fri, 20 Feb 2026 16:48:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555798+00:00",
+      "status": "needs-human-verification"
+    },
+    {
+      "id": "b49a02e2fa0fd1237ea14172b39ba3143f5676dd20ad87197a56d935abb5bb22",
+      "title": "Data Update 6 for 2026: In Search of Profitability!",
+      "url": "https://aswathdamodaran.blogspot.com/2026/02/data-update-6-for-2026-in-search-of.html",
+      "published_raw": "Mon, 16 Feb 2026 20:12:00 +0000",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "source_id": "aswath-damodaran-blog",
+      "source_name": "Musings on Markets — Aswath Damodaran",
+      "discovered_at": "2026-12-25T19:06:57.555801+00:00",
+      "status": "needs-human-verification"
+    }
+  ]
 }
