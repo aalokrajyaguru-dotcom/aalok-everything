@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-26",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -37,6 +37,210 @@
       "sources": [
         "https://www.berkshirehathaway.com/news/feb1825.pdf",
         "https://www.berkshirehathaway.com/letters/letters.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aswath-damodaran-2026-teaching-ai-age",
+      "title": "Teaching in the AI Age: My Spring 2027 Classes!",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "creator": "Aswath Damodaran",
+      "date": "2026-12-04",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html",
+      "access": "free",
+      "description": "Damodaran outlines his Spring 2027 teaching plans, including how AI will affect valuation, corporate finance and classroom assessment.",
+      "sources": [
+        "https://aswathdamodaran.blogspot.com/2026/12/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aswath-damodaran-2026-ai-trade-deconstructed",
+      "title": "The AI Trade Deconstructed: AI Builders, AI Suppliers and AI Product firms!",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "creator": "Aswath Damodaran",
+      "date": "2026-11-09",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-ai-trade-deconstructed-ai-builders.html",
+      "access": "free",
+      "description": "A framework separating AI infrastructure builders, suppliers and product businesses when analysing the AI investment trade.",
+      "sources": [
+        "https://aswathdamodaran.blogspot.com/2026/11/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aswath-damodaran-2026-anthropic-feedback-loop",
+      "title": "The Anthropic Feedback Loop: The Cost of Capital Delusion and Diversion!",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "creator": "Aswath Damodaran",
+      "date": "2026-11-03",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-anthropic-feedback-loop-cost-of.html",
+      "access": "free",
+      "description": "Damodaran stress-tests his Anthropic valuation and discusses cost of capital, market pricing and risk assumptions.",
+      "sources": [
+        "https://aswathdamodaran.blogspot.com/2026/11/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aswath-damodaran-2026-anthropic-prospectus",
+      "title": "The Anthropic Prospectus Arrives: My (but not the) IPO valuation!",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "creator": "Aswath Damodaran",
+      "date": "2026-10-28",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://aswathdamodaran.blogspot.com/2026/10/the-anthropic-prospectus-arrives-ipo.html",
+      "access": "free",
+      "description": "A valuation of Anthropic based on its IPO prospectus, including growth, margins, reinvestment and risk.",
+      "sources": [
+        "https://aswathdamodaran.blogspot.com/2026/10/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "aswath-damodaran-2026-anthropic-per-share-update",
+      "title": "The Rocky Road from Aggregate to Per Share Value: Anthropic's IPO update",
+      "people": [
+        "aswath-damodaran"
+      ],
+      "creator": "Aswath Damodaran",
+      "date": "2026-11-18",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://aswathdamodaran.blogspot.com/2026/11/the-rocky-road-from-aggregate-to-per.html",
+      "access": "free",
+      "description": "An update to Damodaran's Anthropic valuation, focusing on share classes, dilution and the move from aggregate equity value to per-share value.",
+      "sources": [
+        "https://aswathdamodaran.blogspot.com/2026/11/",
+        "https://pages.stern.nyu.edu/~adamodar/pdfiles/blog/AnthropicIPOUpdate.pdf"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nassim-taleb-2026-how-i-write",
+      "title": "How I Write",
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
+      "creator": "Nassim Nicholas Taleb",
+      "date": "2026-12-16",
+      "date_type": "publication",
+      "format": "Essay",
+      "url": "https://nntaleb.substack.com/p/how-i-write-2",
+      "access": "free",
+      "description": "An essay on writing, time, the future readership of books and the temptation to chase contemporary fashions.",
+      "sources": [
+        "https://nassimtaleb.org/2026/",
+        "https://substack.com/home/post/p-229423550"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nassim-taleb-2026-dead-languages",
+      "title": "On The Beautiful but Annoying Rigidity of Dead Languages",
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
+      "creator": "Nassim Nicholas Taleb",
+      "date": "2026-11-22",
+      "date_type": "publication",
+      "format": "Essay",
+      "url": "https://nntaleb.substack.com/p/on-the-beautiful-but-annoying-rigidity",
+      "access": "free",
+      "description": "Taleb reflects on the role of scholarly and religious languages in preserving ideas across time and place.",
+      "sources": [
+        "https://nassimtaleb.org/2026/",
+        "https://nassimtaleb.org/2026/11/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nassim-taleb-2026-book-is-book",
+      "title": "The Book is a Book, not Disembodied Information",
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
+      "creator": "Nassim Nicholas Taleb",
+      "date": "2026-08-16",
+      "date_type": "publication",
+      "format": "Essay",
+      "url": "https://nntaleb.substack.com/p/the-book-is-a-book-not-disembodied",
+      "access": "free",
+      "description": "An essay arguing that reducing a book to portable information can discard important physical, historical and experiential dimensions.",
+      "sources": [
+        "https://nassimtaleb.org/2026/",
+        "https://nntaleb.substack.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nassim-taleb-2026-have-another-drink",
+      "title": "Have Another Drink!",
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
+      "creator": "Nassim Nicholas Taleb",
+      "date": "2026-08-16",
+      "date_type": "publication",
+      "format": "Essay",
+      "url": "https://nntaleb.substack.com/p/have-another-drink",
+      "access": "free",
+      "description": "Taleb critiques the interpretation of a 2026 study on alcohol consumption and mortality risk.",
+      "sources": [
+        "https://nassimtaleb.org/2026/",
+        "https://nntaleb.substack.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nassim-taleb-2026-black-swan-paper-announcement",
+      "title": "New paper on the Black Swan problem using Maximum Ignorance Probability",
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
+      "creator": "Nassim Nicholas Taleb",
+      "date": "2026-12-03",
+      "date_type": "publication",
+      "format": "Research announcement",
+      "url": "https://x.com/nntaleb/status/2127725850993045842",
+      "access": "free",
+      "description": "Taleb's public announcement of a new paper addressing the Black Swan problem using Maximum Ignorance Probability; the linked post is an announcement rather than the paper text.",
+      "sources": [
+        "https://nassimtaleb.org/2026/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "warren-buffett-2026-chairman-emeritus-letter",
+      "title": "Letter to Berkshire Hathaway Shareholders — Chairman Emeritus transition",
+      "people": [
+        "warren-buffett"
+      ],
+      "creator": "Warren E. Buffett",
+      "date": "2026-09-18",
+      "date_type": "publication",
+      "format": "Shareholder letter",
+      "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+      "access": "free",
+      "description": "Buffett's letter to shareholders accompanying the announcement that he would become Chairman Emeritus while remaining a director.",
+      "sources": [
+        "https://www.berkshirehathaway.com/news/sep1826.pdf",
+        "https://www.berkshirehathaway.com/news/"
       ],
       "verified": true
     }
