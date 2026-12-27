@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -241,6 +241,188 @@
       "sources": [
         "https://www.berkshirehathaway.com/news/sep1826.pdf",
         "https://www.berkshirehathaway.com/news/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "benjamin-graham-1946-current-problems-lecture-1",
+      "title": "Current Problems in Security Analysis — Lecture 1",
+      "people": [
+        "benjamin-graham"
+      ],
+      "creator": "Benjamin Graham",
+      "date": "1946",
+      "date_type": "period",
+      "format": "Lecture transcript",
+      "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture1.pdf",
+      "access": "free",
+      "description": "First transcript in Graham's ten-part lecture series at the New York Institute of Finance, September 1946–February 1947.",
+      "sources": [
+        "https://business.columbia.edu/heilbrunn/resources/archives"
+      ],
+      "verified": true
+    },
+    {
+      "id": "benjamin-graham-1946-current-problems-lecture-2",
+      "title": "Current Problems in Security Analysis — Lecture 2",
+      "people": [
+        "benjamin-graham"
+      ],
+      "creator": "Benjamin Graham",
+      "date": "1946",
+      "date_type": "period",
+      "format": "Lecture transcript",
+      "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture2.pdf",
+      "access": "free",
+      "description": "Second transcript in Graham's ten-part lecture series at the New York Institute of Finance, September 1946–February 1947.",
+      "sources": [
+        "https://business.columbia.edu/heilbrunn/resources/archives"
+      ],
+      "verified": true
+    },
+    {
+      "id": "benjamin-graham-1946-current-problems-lecture-3",
+      "title": "Current Problems in Security Analysis — Lecture 3",
+      "people": [
+        "benjamin-graham"
+      ],
+      "creator": "Benjamin Graham",
+      "date": "1946",
+      "date_type": "period",
+      "format": "Lecture transcript",
+      "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture3.pdf",
+      "access": "free",
+      "description": "Third transcript in Graham's ten-part lecture series at the New York Institute of Finance, September 1946–February 1947.",
+      "sources": [
+        "https://business.columbia.edu/heilbrunn/resources/archives"
+      ],
+      "verified": true
+    },
+    {
+      "id": "benjamin-graham-1946-current-problems-lecture-4",
+      "title": "Current Problems in Security Analysis — Lecture 4",
+      "people": [
+        "benjamin-graham"
+      ],
+      "creator": "Benjamin Graham",
+      "date": "1946",
+      "date_type": "period",
+      "format": "Lecture transcript",
+      "url": "https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham_Sept1946Feb1947_CurrentProblemsinSecurityAnalysis_Lecture4.pdf",
+      "access": "free",
+      "description": "Fourth transcript in Graham's ten-part lecture series at the New York Institute of Finance, September 1946–February 1947.",
+      "sources": [
+        "https://business.columbia.edu/heilbrunn/resources/archives"
+      ],
+      "verified": true
+    },
+    {
+      "id": "daniel-kahneman-2002-maps-bounded-rationality-nobel-lecture",
+      "title": "Maps of Bounded Rationality: A Perspective on Intuitive Judgment and Choice",
+      "people": [
+        "daniel-kahneman"
+      ],
+      "creator": "Daniel Kahneman",
+      "date": "2002-12-08",
+      "date_type": "event",
+      "format": "Nobel Prize lecture",
+      "url": "https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf",
+      "access": "free",
+      "description": "Kahneman's Nobel Prize lecture reviewing heuristics of judgment, risky choice and framing effects.",
+      "sources": [
+        "https://www.nobelprize.org/prizes/economic-sciences/2002/kahneman/lecture/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "daniel-kahneman-2014-hindsights-princeton",
+      "title": "Hindsights",
+      "people": [
+        "daniel-kahneman"
+      ],
+      "creator": "Daniel Kahneman",
+      "date": "2014-02-10",
+      "date_type": "event",
+      "format": "Public lecture",
+      "url": "https://lectures.princeton.edu/lectures/2014/daniel-kahneman",
+      "access": "free",
+      "description": "Princeton public lecture in which Kahneman connected psychological research to the limited role of reason in human life.",
+      "sources": [
+        "https://lectures.princeton.edu/lectures/2014/daniel-kahneman"
+      ],
+      "verified": true
+    },
+    {
+      "id": "daniel-kahneman-2003-perspective-judgment-choice",
+      "title": "A Perspective on Judgment and Choice: Mapping Bounded Rationality",
+      "people": [
+        "daniel-kahneman"
+      ],
+      "creator": "Daniel Kahneman",
+      "date": "2003-09-01",
+      "date_type": "publication",
+      "format": "Journal article",
+      "url": "https://doi.org/10.1037/0003-066X.58.9.697",
+      "access": "publisher",
+      "description": "Review of Kahneman and Tversky's work on accessibility, intuition, deliberate reasoning, prospect theory and framing.",
+      "sources": [
+        "https://kahneman.scholar.princeton.edu/publications",
+        "https://pubmed.ncbi.nlm.nih.gov/14584987/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-shiller-2026-non-marginal-investor-beliefs",
+      "title": "“Non-Marginal” Investor Beliefs",
+      "people": [
+        "robert-shiller"
+      ],
+      "creator": "William N. Goetzmann, Dasol Kim and Robert J. Shiller",
+      "date": "2026-09-01",
+      "date_type": "publication",
+      "format": "NBER working paper",
+      "url": "https://www.nber.org/papers/w35708",
+      "access": "free",
+      "description": "Working paper studying how beliefs of investors who leave the market relate to asset prices, expected returns and perceived crash risks.",
+      "sources": [
+        "https://www.nber.org/papers/w35708",
+        "https://cowles.yale.edu/research/cfdp-2558-non-marginal-investor-beliefs"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-shiller-2020-understanding-pandemic-stock-market",
+      "title": "Understanding the Pandemic Stock Market",
+      "people": [
+        "robert-shiller"
+      ],
+      "creator": "Robert J. Shiller",
+      "date": "2020-07-07",
+      "date_type": "publication",
+      "format": "Commentary",
+      "url": "https://www.project-syndicate.org/commentary/understanding-us-pandemic-stock-market-by-robert-j-shiller-2020-07",
+      "access": "registration",
+      "description": "Shiller explores why US equity prices remained resilient during the pandemic despite deteriorating economic fundamentals, using crowd psychology and narrative dynamics.",
+      "sources": [
+        "https://www1.project-syndicate.org/columnist/robert-j-shiller"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-shiller-2020-two-pandemics",
+      "title": "The Two Pandemics",
+      "people": [
+        "robert-shiller"
+      ],
+      "creator": "Robert J. Shiller",
+      "date": "2020-03-31",
+      "date_type": "publication",
+      "format": "Commentary",
+      "url": "https://www.project-syndicate.org/commentary/how-covid19-pandemic-affects-financial-market-narratives-by-robert-j-shiller-2020-03",
+      "access": "registration",
+      "description": "Shiller distinguishes the health crisis from the pandemic of financial anxiety and examines their intertwined effects on markets.",
+      "sources": [
+        "https://www1.project-syndicate.org/columnist/robert-j-shiller"
       ],
       "verified": true
     }
