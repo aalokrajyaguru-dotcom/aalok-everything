@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -423,6 +423,186 @@
       "description": "Shiller distinguishes the health crisis from the pandemic of financial anxiety and examines their intertwined effects on markets.",
       "sources": [
         "https://www1.project-syndicate.org/columnist/robert-j-shiller"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rajeev-thakkar-2024-market-strategy-value-research",
+      "title": "Rajeev Thakkar on Market Strategy: Why I’m Happy to Underperform & Other Insights",
+      "people": [
+        "rajeev-thakkar"
+      ],
+      "creator": "Rajeev Thakkar; interview by Value Research",
+      "date": "2024-09-02",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://podcasts.apple.com/in/podcast/rajeev-thakkar-on-market-strategy-why-im-happy-to-underperform/id1740768777?i=1000668012056",
+      "access": "free",
+      "description": "A 42-minute interview on PPFAS's investment framework, holding cash, market valuations, international equities and accepting periods of relative underperformance.",
+      "sources": [
+        "https://podcasts.apple.com/in/podcast/rajeev-thakkar-on-market-strategy-why-im-happy-to-underperform/id1740768777?i=1000668012056"
+      ],
+      "verified": true
+    },
+    {
+      "id": "rajeev-thakkar-2024-staying-invested-mint",
+      "title": "Staying Invested More Important Than Constantly Tweaking Portfolio: Parag Parikh's Rajeev Thakkar",
+      "people": [
+        "rajeev-thakkar"
+      ],
+      "creator": "Rajeev Thakkar; Mint",
+      "date": "2024-03-29",
+      "date_type": "publication",
+      "format": "Video interview",
+      "url": "https://www.livemint.com/videos/money/staying-invested-more-important-than-constantly-tweaking-portfolio-parag-parikhs-rajeev-thakkar-11711805170922.html",
+      "access": "free",
+      "description": "In Mint's Guru Portfolios series, Thakkar discusses asset allocation, risk appetite and the value of staying invested instead of repeatedly changing a portfolio based on past returns.",
+      "sources": [
+        "https://www.youtube.com/watch?v=HlJRDQJkuY4"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samir-arora-2024-market-trends-core-report",
+      "title": "Navigating Market Trends And Investment Strategies with Samir Arora",
+      "people": [
+        "samir-arora"
+      ],
+      "creator": "Samir Arora; interview by Govindraj Ethiraj",
+      "date": "2024-12-24",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://www.thecore.in/podcasts/navigating-market-trends-and-investment-strategies-with-samir-arora-804924",
+      "access": "free",
+      "description": "A year-end conversation about Indian mutual fund flows, market cycles, retail investor behaviour and sector allocation.",
+      "sources": [
+        "https://podcasts.apple.com/in/podcast/466-navigating-market-trends-and-investment/id1687446175?i=1000681496723"
+      ],
+      "verified": true
+    },
+    {
+      "id": "samir-arora-2025-building-long-term-alpha",
+      "title": "Money Masters: Samir Arora of Helios Capital on Building Long-Term Alpha",
+      "people": [
+        "samir-arora"
+      ],
+      "creator": "Samir Arora; interview by Dhirendra Kumar",
+      "date": "2025-04-23",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://podcasts.apple.com/gb/podcast/money-masters-samir-arora-of-helios-capital-on/id1740768777?i=1000704555136",
+      "access": "free",
+      "description": "A discussion of Helios Capital's investment framework, governance filters, holding periods, portfolio construction and risk management.",
+      "sources": [
+        "https://podcasts.apple.com/gb/podcast/money-masters-samir-arora-of-helios-capital-on/id1740768777?i=1000704555136"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sunil-singhania-2024-fireside-chat-kuwait-icai",
+      "title": "Fireside chat with Sunil Singhania — Glimpses of an extraordinary life",
+      "people": [
+        "sunil-singhania"
+      ],
+      "creator": "Sunil Singhania; Kuwait Chapter of ICAI",
+      "date": "2024-03-19",
+      "date_type": "publication",
+      "format": "Fireside chat",
+      "url": "https://insights.abakkusinvest.com/fireside-chat-with-sunil-singhania-glimpses-of-an-extraordinary-life/",
+      "access": "free",
+      "description": "A fireside conversation in which Abakkus founder Sunil Singhania discusses his entrepreneurial journey. The publisher page records a 19 March 2024 update date.",
+      "sources": [
+        "https://insights.abakkusinvest.com/fireside-chat-with-sunil-singhania-glimpses-of-an-extraordinary-life/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "devina-mehra-2024-india-opportunity-podcast",
+      "title": "Managing $600Million AUM | Ep14 The India Opportunity Podcast ft Devina Mehra",
+      "people": [
+        "devina-mehra"
+      ],
+      "creator": "Devina Mehra; The India Opportunity Show",
+      "date": "2024-07-24",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://theindiaopportunity.com/p/managing-600million-aum-ep14-the",
+      "access": "free",
+      "description": "A long-form conversation with First Global founder Devina Mehra about building the firm over three decades and investing in public markets.",
+      "sources": [
+        "https://theindiaopportunity.com/p/managing-600million-aum-ep14-the"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ramesh-damani-2025-market-nuances-cnbc",
+      "title": "Market Veteran Ramesh Damani On Understanding Market Nuances",
+      "people": [
+        "ramesh-damani"
+      ],
+      "creator": "Ramesh Damani; CNBC-TV18",
+      "date": "2025-01-24",
+      "date_type": "publication",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=vGnY7-pkZbk",
+      "access": "free",
+      "description": "Damani reflects on India's long-term structural economic change and its implications for investors.",
+      "sources": [
+        "https://www.youtube.com/watch?v=vGnY7-pkZbk"
+      ],
+      "verified": true
+    },
+    {
+      "id": "ramesh-damani-2025-value-investing-cnbc",
+      "title": "Value Investing Is The Only Kind Of Investing: Market Veteran & BSE Member Ramesh Damani",
+      "people": [
+        "ramesh-damani"
+      ],
+      "creator": "Ramesh Damani; interview by Surabhi Upadhyay, CNBC-TV18",
+      "date": "2025-03-31",
+      "date_type": "publication",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=50aaBVMbQGs",
+      "access": "free",
+      "description": "A CNBC-TV18 conversation about Damani's sector preferences, views on public-sector companies and advice for younger investors.",
+      "sources": [
+        "https://www.youtube.com/watch?v=50aaBVMbQGs"
+      ],
+      "verified": true
+    },
+    {
+      "id": "tim-urban-2025-sights-sounds-bhutan",
+      "title": "The sights and sounds of Bhutan",
+      "people": [
+        "tim-urban"
+      ],
+      "creator": "Tim Urban",
+      "date": "2025-11-25",
+      "date_type": "publication",
+      "format": "Blog article",
+      "url": "https://waitbutwhy.com/2025/11/bhutan.html",
+      "access": "free",
+      "description": "Urban's illustrated long-form travel essay about a visit to Bhutan, combining personal observations with history and cultural context.",
+      "sources": [
+        "https://waitbutwhy.com/2025/11/bhutan.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nate-silver-2026-announcing-still-counting",
+      "title": "Announcing “Still Counting” with Galen Druke and Clare Malone",
+      "people": [
+        "nate-silver"
+      ],
+      "creator": "Nate Silver",
+      "date": "2026-09-03",
+      "date_type": "publication",
+      "format": "Podcast announcement",
+      "url": "https://www.natesilver.net/p/announcing-still-counting-with-galen",
+      "access": "free",
+      "description": "Silver announces a new podcast with former FiveThirtyEight colleagues Galen Druke and Clare Malone, produced by Crooked Media.",
+      "sources": [
+        "https://www.natesilver.net/p/announcing-still-counting-with-galen"
       ],
       "verified": true
     }
