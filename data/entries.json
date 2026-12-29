@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -604,6 +604,186 @@
       "description": "Silver announces a new podcast with former FiveThirtyEight colleagues Galen Druke and Clare Malone, produced by Crooked Media.",
       "sources": [
         "https://www.natesilver.net/p/announcing-still-counting-with-galen"
+      ],
+      "verified": true
+    },
+    {
+      "id": "charlie-munger-1984-house-testimony",
+      "title": "Statement of Charles T. Munger to the U.S. House of Representatives",
+      "people": [
+        "charlie-munger"
+      ],
+      "creator": "Charles T. Munger",
+      "date": "1984",
+      "date_type": "period",
+      "format": "Congressional testimony",
+      "url": "https://worldlypartners.com/wp-content/uploads/2024/04/1984-Charlie-Munger-Testimony.pdf",
+      "access": "free",
+      "description": "Munger's testimony on takeover regulation, shareholder protections and the effects of hostile corporate control activity, submitted to a House subcommittee.",
+      "sources": [
+        "https://worldlypartners.com/charlie-munger-archive/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "charlie-munger-1984-opinion-stock-market",
+      "title": "Opinion Piece on the Stock Market",
+      "people": [
+        "charlie-munger"
+      ],
+      "creator": "Charles T. Munger",
+      "date": "1984-01-26",
+      "date_type": "publication",
+      "format": "Opinion piece",
+      "url": "https://worldlypartners.com/wp-content/uploads/2024/01/1984-opinion-piece-on-the-stock-market.pdf",
+      "access": "free",
+      "description": "Munger's early critique of short-term stock-market speculation and its potential damage to the public reputation of capitalism.",
+      "sources": [
+        "https://worldlypartners.com/charlie-munger-archive/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "charlie-munger-1994-worldly-wisdom-usc",
+      "title": "A Lesson on Elementary, Worldly Wisdom as It Relates to Investment Management & Business",
+      "people": [
+        "charlie-munger"
+      ],
+      "creator": "Charles T. Munger",
+      "date": "1994",
+      "date_type": "event",
+      "format": "Lecture transcript",
+      "url": "https://worldlypartners.com/wp-content/uploads/2024/01/1994-lecture-by-charlie-munger-at-usc-a-lesson-on-elementary-worldly-wisdom-as-it-relates-to-investment.pdf",
+      "access": "free",
+      "description": "Munger's lecture to students at the University of Southern California on multidisciplinary mental models, accounting, psychology, incentives, scale and investment judgment; transcript published in Outstanding Investor Digest in 1995.",
+      "sources": [
+        "https://worldlypartners.com/charlie-munger-archive/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "charlie-munger-1996-practical-thought",
+      "title": "Practical Thought About Practical Thought",
+      "people": [
+        "charlie-munger"
+      ],
+      "creator": "Charles T. Munger",
+      "date": "1996",
+      "date_type": "period",
+      "format": "Speech transcript",
+      "url": "https://worldlypartners.com/wp-content/uploads/2024/01/1996-practical-thought-about-practical-thought.pdf",
+      "access": "free",
+      "description": "Munger's remarks on practical reasoning and the habits that support sound judgment.",
+      "sources": [
+        "https://worldlypartners.com/charlie-munger-archive/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "charlie-munger-2002-optimism-accounting",
+      "title": "Optimism Has No Place in Accounting",
+      "people": [
+        "charlie-munger"
+      ],
+      "creator": "Charles T. Munger",
+      "date": "2002",
+      "date_type": "period",
+      "format": "Essay",
+      "url": "https://worldlypartners.com/wp-content/uploads/2024/01/2002-optimism-has-no-place-in-accounting.pdf",
+      "access": "free",
+      "description": "Munger's warning about optimism and wishful thinking in accounting and financial reporting.",
+      "sources": [
+        "https://worldlypartners.com/charlie-munger-archive/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "seth-klarman-2006-psychology-leadership-hbs",
+      "title": "Seth Klarman: Interview at Harvard Business School — The Psychology of Leadership",
+      "people": [
+        "seth-klarman"
+      ],
+      "creator": "Seth Klarman; Harvard Business School",
+      "date": "2006",
+      "date_type": "period",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=VEAGT7X010M",
+      "access": "free",
+      "description": "Harvard Business School interview with Klarman on leadership and the psychology of managing an investment organisation.",
+      "sources": [
+        "https://www.bishoprockcap.com/library/seth-klarman"
+      ],
+      "verified": true
+    },
+    {
+      "id": "seth-klarman-2010-margin-of-safety-hbs",
+      "title": "Interview with Seth Klarman, MBA 1982 — Margin of Safety",
+      "people": [
+        "seth-klarman"
+      ],
+      "creator": "Seth Klarman; Harvard Business School",
+      "date": "2010-01",
+      "date_type": "period",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=LoA9QPyKYSg",
+      "access": "free",
+      "description": "Harvard Business School interview revisiting Klarman's value-investing philosophy and his book Margin of Safety.",
+      "sources": [
+        "https://www.bishoprockcap.com/library/seth-klarman"
+      ],
+      "verified": true
+    },
+    {
+      "id": "seth-klarman-2010-born-entrepreneur-hbs",
+      "title": "Interview with Seth Klarman, MBA 1982 — Born to Be an Entrepreneur",
+      "people": [
+        "seth-klarman"
+      ],
+      "creator": "Seth Klarman; Harvard Business School",
+      "date": "2010-01",
+      "date_type": "period",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=cyjWlsUkUeQ",
+      "access": "free",
+      "description": "Harvard Business School interview about Klarman's early career and the entrepreneurial origins of Baupost.",
+      "sources": [
+        "https://www.bishoprockcap.com/library/seth-klarman"
+      ],
+      "verified": true
+    },
+    {
+      "id": "seth-klarman-2023-timeless-value-investing",
+      "title": "Timeless Value Investing",
+      "people": [
+        "seth-klarman"
+      ],
+      "creator": "Seth Klarman; interviewer Ted Seides",
+      "date": "2023-07-17",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://www.capitalallocators.com/podcast/timeless-value-investing/",
+      "access": "free",
+      "description": "Episode 328 of Capital Allocators, discussing Klarman's path to Baupost, value-investing principles, diligence, portfolio construction, risk management and capital allocation.",
+      "sources": [
+        "https://www.capitalallocators.com/podcast/timeless-value-investing/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "seth-klarman-2025-finding-value-maintaining-discipline",
+      "title": "Seth Klarman on Finding Value and Maintaining Discipline",
+      "people": [
+        "seth-klarman"
+      ],
+      "creator": "Seth Klarman; interviewer John Waldron",
+      "date": "2025-05-27",
+      "date_type": "event",
+      "format": "Interview",
+      "url": "https://podcasts.apple.com/us/podcast/seth-klarman-on-finding-value-and-maintaining-discipline/id1373320104?i=1000718552942",
+      "access": "free",
+      "description": "Talks at GS conversation recorded at Goldman Sachs headquarters, covering value investing, margin of safety, downside protection, patience, portfolio construction and investor psychology.",
+      "sources": [
+        "https://podcasts.apple.com/us/podcast/seth-klarman-on-finding-value-and-maintaining-discipline/id1373320104?i=1000718552942"
       ],
       "verified": true
     }
