@@ -938,6 +938,44 @@
         "https://cialdini.com/media"
       ],
       "verified": true
+    },
+    {
+      "id": "robert-cialdini-2000-creating-product-craze",
+      "title": "Creating A Product Craze",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert B. Cialdini; Entrepreneur",
+      "date": "2000-08-07",
+      "date_type": "publication",
+      "format": "Article",
+      "url": "https://www.entrepreneur.com/business-news/business-creating-a-product-craze/31170",
+      "access": "free",
+      "description": "An interview-based article explaining how price signals, scarcity and social proof can contribute to the creation of commercial product crazes.",
+      "sources": [
+        "https://www.entrepreneur.com/business-news/business-creating-a-product-craze/31170",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2008-applying-resisting-peer-influence",
+      "title": "Applying (and Resisting) Peer Influence",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Vladas Griskevicius, Robert B. Cialdini and Noah J. Goldstein",
+      "date": "2008-01-01",
+      "date_type": "publication",
+      "format": "Journal article",
+      "url": "https://shop.sloanreview.mit.edu/store/applying-and-resisting-peer-influence",
+      "access": "publisher",
+      "description": "An article examining how social norms and the behaviour of similar others influence managerial decisions, and how managers can recognise and resist unintended peer effects.",
+      "sources": [
+        "https://shop.sloanreview.mit.edu/store/applying-and-resisting-peer-influence",
+        "https://experts.umn.edu/en/publications/applying-and-resisting-peer-influence"
+      ],
+      "verified": true
     }
   ]
 }
