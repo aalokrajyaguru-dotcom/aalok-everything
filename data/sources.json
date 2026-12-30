@@ -6,7 +6,9 @@
       "id": "aswath-damodaran-blog",
       "name": "Musings on Markets — Aswath Damodaran",
       "feed_url": "https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss",
-      "people": ["aswath-damodaran"],
+      "people": [
+        "aswath-damodaran"
+      ],
       "publisher_url": "https://aswathdamodaran.blogspot.com/",
       "format": "Blog"
     },
@@ -14,7 +16,9 @@
       "id": "aswath-damodaran-substack",
       "name": "Musings on Markets — Aswath Damodaran",
       "feed_url": "https://aswathdamodaran.substack.com/feed",
-      "people": ["aswath-damodaran"],
+      "people": [
+        "aswath-damodaran"
+      ],
       "publisher_url": "https://aswathdamodaran.substack.com/",
       "format": "Newsletter"
     },
@@ -22,9 +26,22 @@
       "id": "nassim-taleb-substack",
       "name": "Nassim Nicholas Taleb — Substack",
       "feed_url": "https://nntaleb.substack.com/feed",
-      "people": ["nassim-nicholas-taleb"],
+      "people": [
+        "nassim-nicholas-taleb"
+      ],
       "publisher_url": "https://nntaleb.substack.com/",
       "format": "Newsletter"
+    },
+    {
+      "id": "robert-cialdini-media",
+      "name": "Robert Cialdini — Media & Press Library",
+      "feed_url": null,
+      "people": [
+        "robert-cialdini"
+      ],
+      "publisher_url": "https://cialdini.com/media",
+      "format": "Media library",
+      "notes": "Official index of Cialdini talks, interviews, podcasts, radio appearances, articles and research. Treat as a discovery index; verify each item at its original publisher."
     }
   ]
 }
