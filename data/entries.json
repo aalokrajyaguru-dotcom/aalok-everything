@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -784,6 +784,158 @@
       "description": "Talks at GS conversation recorded at Goldman Sachs headquarters, covering value investing, margin of safety, downside protection, patience, portfolio construction and investor psychology.",
       "sources": [
         "https://podcasts.apple.com/us/podcast/seth-klarman-on-finding-value-and-maintaining-discipline/id1373320104?i=1000718552942"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2023-change-my-mind-presuasion",
+      "title": "Change My Mind: Using “Pre-suasion” to Influence Others",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Matt Abrahams and Robert Cialdini; Stanford Graduate School of Business",
+      "date": "2023-01-24",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://www.gsb.stanford.edu/insights/change-my-mind-using-pre-suasion-influence-others",
+      "access": "free",
+      "description": "A conversation explaining how attention and framing prepare an audience before a persuasive message is delivered.",
+      "sources": [
+        "https://www.gsb.stanford.edu/insights/change-my-mind-using-pre-suasion-influence-others",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2015-new-technologies-persuade-old-ways",
+      "title": "New Technologies Persuade in Old Ways",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "George Anders; Robert Cialdini",
+      "date": "2015-03-23",
+      "date_type": "publication",
+      "format": "Interview article",
+      "url": "https://www.technologyreview.com/2015/03/23/168838/new-technologies-persuade-in-old-ways/",
+      "access": "free",
+      "description": "MIT Technology Review interview examining how established principles of persuasion operate through newer technologies.",
+      "sources": [
+        "https://www.technologyreview.com/2015/03/23/168838/new-technologies-persuade-in-old-ways/",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2024-persuasion-lasting-organizational-change",
+      "title": "Using Persuasion to Spur Lasting Organizational Change",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert B. Cialdini and Steve Martin",
+      "date": "2024-07-26",
+      "date_type": "publication",
+      "format": "Article",
+      "url": "https://hbr.org/2024/07/using-persuasion-to-spur-lasting-organizational-change",
+      "access": "free",
+      "description": "An article on applying persuasion differently when leaders seek durable behavioural change, including compromise, unity and a system steward.",
+      "sources": [
+        "https://hbr.org/2024/07/using-persuasion-to-spur-lasting-organizational-change",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2017-happier-principles-influence",
+      "title": "Make Yourself Happier Using Principles of Influence",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert B. Cialdini",
+      "date": "2017-10-01",
+      "date_type": "publication",
+      "format": "Article",
+      "url": "https://www.influenceatwork.com/a-happier-you-in-2017/",
+      "access": "free",
+      "description": "Cialdini applies pre-suasion to personal habits, including beginning the day by recording gratitude and positive experiences.",
+      "sources": [
+        "https://www.influenceatwork.com/a-happier-you-in-2017/",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2018-how-persuade-people",
+      "title": "How to persuade people (hint: not by telling them they're stupid)",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert Cialdini; W. P. Carey School of Business",
+      "date": "2018-03-09",
+      "date_type": "publication",
+      "format": "Interview article",
+      "url": "https://news.wpcarey.asu.edu/20180309-how-persuade-people-hint-not-telling-them-theyre-stupid",
+      "access": "free",
+      "description": "An interview about reducing defensiveness and using empathy and face-saving approaches to persuade people with opposing views.",
+      "sources": [
+        "https://news.wpcarey.asu.edu/20180309-how-persuade-people-hint-not-telling-them-theyre-stupid",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2018-power-persuasion-presuasion-change",
+      "title": "The Power of Persuasion and Pre-Suasion to Produce Change",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert Cialdini and Steve Martin",
+      "date": "2018-08-03",
+      "date_type": "publication",
+      "format": "Research commentary",
+      "url": "https://crestresearch.ac.uk/comment/power-of-persuasion-and-pre-suasion/",
+      "access": "free",
+      "description": "A research-oriented discussion of six principles of persuasion and the role of pre-suasion in producing effective, ethical change.",
+      "sources": [
+        "https://crestresearch.ac.uk/comment/power-of-persuasion-and-pre-suasion/",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2017-understanding-persuasion-consumers",
+      "title": "Understanding how persuasion works can make consumers more savvy",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert B. Cialdini; American Psychological Association",
+      "date": "2017-08-04",
+      "date_type": "publication",
+      "format": "Interview article",
+      "url": "https://www.apa.org/news/press/releases/2017/08/persuasion-consumers.aspx",
+      "access": "free",
+      "description": "An APA interview on recognising influence tactics, resisting manipulation and distinguishing ethical persuasion from exploitation.",
+      "sources": [
+        "https://www.apa.org/news/press/releases/2017/08/persuasion-consumers.aspx",
+        "https://cialdini.com/media"
+      ],
+      "verified": true
+    },
+    {
+      "id": "robert-cialdini-2017-science-influence-art-persuasion",
+      "title": "Using the Science of Influence to Improve the Art of Persuasion",
+      "people": [
+        "robert-cialdini"
+      ],
+      "creator": "Robert B. Cialdini",
+      "date": "2017-08-04",
+      "date_type": "publication",
+      "format": "Program paper",
+      "url": "https://www.apa.org/news/press/releases/2017/08/influence-persuasion.pdf",
+      "access": "free",
+      "description": "A program paper describing Cialdini's presentation of six universal principles of influence and their ethical application.",
+      "sources": [
+        "https://www.apa.org/news/press/releases/2017/08/influence-persuasion.pdf",
+        "https://cialdini.com/media"
       ],
       "verified": true
     }
