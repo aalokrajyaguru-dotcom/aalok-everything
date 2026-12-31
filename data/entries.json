@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -974,6 +974,207 @@
       "sources": [
         "https://shop.sloanreview.mit.edu/store/applying-and-resisting-peer-influence",
         "https://experts.umn.edu/en/publications/applying-and-resisting-peer-influence"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sanjay-bakshi-2024-et-now-interview",
+      "title": "ET Now Interview",
+      "people": [
+        "sanjay-bakshi"
+      ],
+      "creator": "Sanjay Bakshi; ET Now",
+      "date": "2024-12-27",
+      "date_type": "publication",
+      "format": "Video interview",
+      "url": "https://www.youtube.com/watch?v=OzJu3kng3fU",
+      "access": "free",
+      "description": "First part of a four-part ET Now interview published on Bakshi's official blog.",
+      "sources": [
+        "https://fundooprofessor.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sanjay-bakshi-2024-outlook-money-interview",
+      "title": "Interview with Outlook Money",
+      "people": [
+        "sanjay-bakshi"
+      ],
+      "creator": "Sanjay Bakshi; Outlook Money",
+      "date": "2024-11-26",
+      "date_type": "publication",
+      "format": "Video interview",
+      "url": "https://youtu.be/iWiLu_byjRA",
+      "access": "free",
+      "description": "Interview linked from Bakshi's official Fundoo Professor blog.",
+      "sources": [
+        "https://fundooprofessor.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sanjay-bakshi-2024-lse-alumni-lecture-prejudice",
+      "title": "LSE Alumni Lecture on Prejudice",
+      "people": [
+        "sanjay-bakshi"
+      ],
+      "creator": "Sanjay Bakshi",
+      "date": "2024-09-06",
+      "date_type": "publication",
+      "format": "Video lecture",
+      "url": "https://vimeo.com/1006853232",
+      "access": "free",
+      "description": "Re-recorded version of Bakshi's LSE alumni lecture, with additional material, published on his blog.",
+      "sources": [
+        "https://fundooprofessor.com/",
+        "https://sanjaybakshi.com/video-lectures/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sanjay-bakshi-2024-untouchable-irresistible",
+      "title": "From Untouchable to Irresistible: Three Cases on the Pricing of Government-Owned Businesses in Indian Stock Markets",
+      "people": [
+        "sanjay-bakshi"
+      ],
+      "creator": "Sanjay Bakshi",
+      "date": "2024-08-27",
+      "date_type": "publication",
+      "format": "Lecture",
+      "url": "https://youtu.be/0p6k6395ifw",
+      "access": "free",
+      "description": "LSE alumni lecture examining three cases involving the pricing of government-owned businesses in Indian stock markets.",
+      "sources": [
+        "https://fundooprofessor.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "sanjay-bakshi-2024-revised-talk-float",
+      "title": "Revised Talk on the Concept of Float",
+      "people": [
+        "sanjay-bakshi"
+      ],
+      "creator": "Sanjay Bakshi",
+      "date": "2024-07-18",
+      "date_type": "publication",
+      "format": "Talk",
+      "url": "https://bit.ly/3W1qi76",
+      "access": "free",
+      "description": "Updated version of Bakshi's 2012 talk on float, presented at Flame Investment Lab in June 2024.",
+      "sources": [
+        "https://fundooprofessor.com/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shane-parrish-2019-mental-models-sam-harris",
+      "title": "Mental Models — A Conversation with Shane Parrish",
+      "people": [
+        "shane-parrish"
+      ],
+      "creator": "Sam Harris; Shane Parrish",
+      "date": "2019-04-29",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://www.samharris.org/podcasts/making-sense-episodes/155-mental-models",
+      "access": "registration",
+      "description": "Conversation about mental models that should guide thinking and behaviour.",
+      "sources": [
+        "https://www.samharris.org/podcasts/making-sense-episodes/155-mental-models"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shane-parrish-2023-tim-ferriss-695",
+      "title": "Shane Parrish on Wisdom from Warren Buffett, Rules for Better Thinking, How to Reduce Blind Spots, The Dangers of Mental Models, and More (#695)",
+      "people": [
+        "shane-parrish"
+      ],
+      "creator": "Tim Ferriss; Shane Parrish",
+      "date": "2023-09-27",
+      "date_type": "publication",
+      "format": "Podcast interview",
+      "url": "https://tim.blog/2023/09/28/shane-parrish-farnam-street/",
+      "access": "free",
+      "description": "Long-form interview on mental models, decision-making, blind spots, writing and learning.",
+      "sources": [
+        "https://tim.blog/2023/09/28/shane-parrish-farnam-street/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "shane-parrish-2019-scott-page-model-thinker",
+      "title": "Mental Models for Complexity | Scott Page and Shane Parrish — The Knowledge Project #55",
+      "people": [
+        "shane-parrish"
+      ],
+      "creator": "Shane Parrish; Scott Page; The Knowledge Project",
+      "date": "2019-08-13",
+      "date_type": "publication",
+      "format": "Podcast episode",
+      "url": "https://www.youtube.com/watch?v=TQIzsv_5VRA",
+      "access": "free",
+      "description": "Conversation with Scott Page on mental models, complex systems and solving problems.",
+      "sources": [
+        "https://www.youtube.com/watch?v=TQIzsv_5VRA"
+      ],
+      "verified": true
+    },
+    {
+      "id": "nick-sleep-2001-2014-nomad-letters-approved-collection",
+      "title": "Nomad Investment Partnership Letters to Partners (2001–2014): Approved Collection",
+      "people": [
+        "nick-sleep"
+      ],
+      "creator": "Nick Sleep and Qais Zakaria",
+      "date": "2001/2014",
+      "date_type": "period",
+      "format": "Shareholder letters collection",
+      "url": "https://igyfoundation.org.uk/nomad-partnership-letters/",
+      "access": "free",
+      "description": "The I.G.Y. Foundation's authorised, lightly edited chronological collection of Nomad letters, published with the authors' request that references link to this approved version rather than unauthorised copies.",
+      "sources": [
+        "https://igyfoundation.org.uk/preamble/",
+        "https://igyfoundation.org.uk/nomad-partnership-letters/"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2021-expectations-investing-revised",
+      "title": "Expectations Investing: Reading Stock Prices for Better Returns — Revised and Updated",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Alfred Rappaport",
+      "date": "2021-10-05",
+      "date_type": "publication",
+      "format": "Book / research framework",
+      "url": "https://cup.columbia.edu/book/expectations-investing/9780231203043/",
+      "access": "publisher",
+      "description": "Revised framework for inferring expectations embedded in stock prices and assessing the likelihood of expectations revisions.",
+      "sources": [
+        "https://cup.columbia.edu/book/expectations-investing/9780231203043/",
+        "https://business.columbia.edu/faculty/research/expectations-investing-reading-stock-prices-better-returns-revised-and-updated"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-expectations-investing-chapter-one-excerpt",
+      "title": "Expectations Investing — Chapter 1: The Case for Expectations Investing",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Alfred Rappaport",
+      "date": "2009",
+      "date_type": "period",
+      "format": "Book excerpt",
+      "url": "https://michaelmauboussin.com/assets/excerpt-expectations-investing.pdf",
+      "access": "free",
+      "description": "Publisher-authorised excerpt introducing the idea of reading market prices to infer expectations and identifying gaps between price-implied and investor expectations.",
+      "sources": [
+        "https://michaelmauboussin.com/assets/excerpt-expectations-investing.pdf"
       ],
       "verified": true
     }
