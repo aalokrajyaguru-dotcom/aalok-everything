@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "entries": [
     {
       "id": "warren-buffett-2023-berkshire-letter",
@@ -1175,6 +1175,222 @@
       "description": "Publisher-authorised excerpt introducing the idea of reading market prices to infer expectations and identifying gaps between price-implied and investor expectations.",
       "sources": [
         "https://michaelmauboussin.com/assets/excerpt-expectations-investing.pdf"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-investment-concentration-historical-context",
+      "title": "Investment Concentration in Historical Context",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-12-23",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-us/institutional-investor/insights/consilient-observer/investment-concentration-in-historical-context.html",
+      "access": "free",
+      "description": "Examines long-run concentration in capital expenditure, intangible investment and stock-market value, and compares leading companies' economic-profit share with their market-capitalisation share.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-us/institutional-investor/insights/consilient-observer/investment-concentration-in-historical-context.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-to-free-or-not-to-free-cash-flow",
+      "title": "To Free or Not to Free (Cash Flow)",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-09-17",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-us/financial-advisor/insights/consilient-observer/to-free-or-not-to-free.html",
+      "access": "free",
+      "description": "Studies free cash flow, investment spending and incremental returns at large technology companies, relating free cash flow to return on invested capital.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-us/financial-advisor/insights/consilient-observer/to-free-or-not-to-free.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-public-to-private-equity-long-term-look",
+      "title": "Public to Private Equity in the United States: A Long-Term Look",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-09-01",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-us/financial-advisor/insights/consilient-observer/public-to-private-equity-in-the-us-a-long-term-look.html",
+      "access": "free",
+      "description": "Reviews four decades of shifts between U.S. public equity, buyouts and venture capital, including market size, exits, returns and capital needs.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-us/financial-advisor/insights/consilient-observer/public-to-private-equity-in-the-us-a-long-term-look.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-wisdom-of-crowds-markets",
+      "title": "The Wisdom of Crowds in Markets: Crowd Behavior in Prediction, Betting, and Stock Markets",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-08-05",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/the-wisdom-of-crowds.html",
+      "access": "free",
+      "description": "Compares how prediction, sports-betting, parimutuel and stock markets aggregate information, including accuracy, diversity and incentives.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/the-wisdom-of-crowds.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-opportunities-and-expectations",
+      "title": "Opportunities and Expectations: The Present Value of Growth Opportunities in Valuation",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-06-18",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-gb/intermediary-investor/insights/consilient-observer/opportunities-and-expectations.html",
+      "access": "free",
+      "description": "Explores present value of growth opportunities as a component of stock prices and as a complement to conventional valuation approaches.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-gb/intermediary-investor/insights/consilient-observer/opportunities-and-expectations.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-bayes-and-base-rates-2",
+      "title": "Bayes and Base Rates 2.0: How History Can Guide Our Assessment of the Future",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-05-13",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/publication/insights/articles/article_bayesandbaserates2_ltr.pdf",
+      "access": "free",
+      "description": "Follow-up research applying base rates and Bayesian updating to forecasting, including questions about inflation and transformative technologies.",
+      "sources": [
+        "https://www.morganstanley.com/im/publication/insights/articles/article_bayesandbaserates2_ltr.pdf"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-competitive-advantage-period",
+      "title": "Competitive Advantage Period: The Neglected Value Driver",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-04-14",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-gb/institutional-investor/insights/consilient-observer/the-neglected-value-driver.html",
+      "access": "free",
+      "description": "Examines how long companies can earn returns above their cost of capital and methods for assessing market-implied competitive advantage periods.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-gb/institutional-investor/insights/consilient-observer/the-neglected-value-driver.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2026-who-is-on-the-other-side",
+      "title": "Who Is On the Other Side? A Framework for Understanding Market (In)Efficiency",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2026-01-21",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-sg/institutional-investor/insights/consilient-observer/who-is-on-the-other-side.html",
+      "access": "free",
+      "description": "Presents a framework for understanding market efficiency and classifying the sources of market inefficiency.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-sg/institutional-investor/insights/consilient-observer/who-is-on-the-other-side.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2025-capital-allocation-results-analysis-assessment",
+      "title": "Capital Allocation: Results, Analysis, and Assessment",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2025-11-05",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/publication/insights/articles/article_capitalallocation.pdf",
+      "access": "free",
+      "description": "Analyses how companies raise and spend capital, methods for assessing capital-allocation decisions and their contribution to long-term value per share.",
+      "sources": [
+        "https://www.morganstanley.com/im/publication/insights/articles/article_capitalallocation.pdf"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2025-cash-holdings-data-theory-alternatives",
+      "title": "Cash Holdings: Data, Theory, and Alternatives",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2025-08-05",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/cash-holdings-data-theory-and-alternatives.html",
+      "access": "free",
+      "description": "Examines corporate cash holdings since 1970, why companies hold cash and alternatives for distributing excess cash.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-us/individual-investor/insights/consilient-observer/cash-holdings-data-theory-and-alternatives.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2025-drawdowns-recoveries-base-rates",
+      "title": "Drawdowns and Recoveries: Base Rates for Bottoms and Bounces",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2025-05-21",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/en-hk/institutional-investor/insights/consilient-observer/drawdowns-and-recoveries.html",
+      "access": "free",
+      "description": "Studies historical stock and mutual-fund drawdowns, recovery patterns and base rates for assessing whether securities recover prior highs.",
+      "sources": [
+        "https://www.morganstanley.com/im/en-hk/institutional-investor/insights/consilient-observer/drawdowns-and-recoveries.html"
+      ],
+      "verified": true
+    },
+    {
+      "id": "michael-mauboussin-2025-probabilities-payoffs-expected-value",
+      "title": "Probabilities and Payoffs: The Practicalities and Psychology of Expected Value",
+      "people": [
+        "michael-mauboussin"
+      ],
+      "creator": "Michael J. Mauboussin and Dan Callahan",
+      "date": "2025-02-19",
+      "date_type": "publication",
+      "format": "Research report",
+      "url": "https://www.morganstanley.com/im/publication/insights/articles/article_probabilitiesandpayoffs.pdf",
+      "access": "free",
+      "description": "Discusses expected value in investment decisions, including practical challenges in estimating probabilities, payoffs and position sizes.",
+      "sources": [
+        "https://www.morganstanley.com/im/publication/insights/articles/article_probabilitiesandpayoffs.pdf"
       ],
       "verified": true
     }
